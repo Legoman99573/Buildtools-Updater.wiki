@@ -1,0 +1,1 @@
+Any issues with this script. Create an issue, or I will ignore what you send me. I will post current issues in a wiki named known issues.
